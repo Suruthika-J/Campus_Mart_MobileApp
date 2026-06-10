@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "983318468209",
+    "project_id": "campus-mart-cm",
+    "storage_bucket": "campus-mart-cm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:983318468209:android:d51c386ea72755ff486dd0",
+        "android_client_info": {
+          "package_name": "com.example.campus_mart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3Qm9uUXu8c9erkU7ut_K1_YBuVitMeio"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
